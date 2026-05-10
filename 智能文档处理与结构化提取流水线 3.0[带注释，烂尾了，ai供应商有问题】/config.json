@@ -1,0 +1,14 @@
+{
+  "api_key": "sk-5e87e5b2407e96f2f0f215a08b265f26a68401c3bd7934772f7e716bac9d3ca3",
+  "base_url": "https://www.vibecd.cc/v1",
+  "model_name": "claude-opus-4-7",
+  "max_concurrency": 5,
+  "max_retries": 3,
+  "last_output_dir": "C:\\Users\\13640\\Documents\\提取结果",
+  "window_geometry": {
+    "x": 239,
+    "y": 195,
+    "width": 1510,
+    "height": 800
+  }
+}

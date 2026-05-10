@@ -1,0 +1,10 @@
+[
+  {
+    "file_path": "C:/Users/13640/Desktop/测试发票文件夹/测试发票.txt",
+    "success": false,
+    "data": null,
+    "error": "LLM 提取失败: Your request was blocked.",
+    "duration": 1.2739519999995537,
+    "timestamp": "2026-05-09T09:45:18.981131"
+  }
+]
